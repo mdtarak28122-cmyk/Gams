@@ -1,0 +1,6 @@
+{
+  "name": "Avatar Studio",
+  "description": "AI 3D Human Avatar Studio with precision 5% head rotation, synchronized dual-eye blink rig, camera framing presets, and 3-view face identity analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

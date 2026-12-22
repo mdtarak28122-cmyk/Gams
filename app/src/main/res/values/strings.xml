@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Avatar Studio</string>
+    <string name="cd_toggle_language">Toggle Bengali and English language</string>
+    <string name="cd_integration_info">View integration requirements</string>
+    <string name="cd_viewport_3d">Interactive 3D Human Avatar Viewport</string>
+    <string name="cd_reset_camera">Reset camera orbit and zoom</string>
+    <string name="cd_toggle_fullscreen">Toggle expanded 3D preview</string>
+    <string name="cd_toggle_wireframe">Toggle mesh wireframe overlay</string>
+    <string name="cd_toggle_rig_gizmo">Toggle head bone rig axes</string>
+    <string name="cd_remove_photo">Remove uploaded photo</string>
+    <string name="cd_photo_preview">Uploaded portrait preview</string>
+</resources>
